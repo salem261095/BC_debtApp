@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Debt Ledger",
+    "slug": "bc-debt-app",
+    "scheme": "bc-debt",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.bglani.debt"
+    },
+    "ios": {
+      "bundleIdentifier": "com.bglani.debt"
+    },
+    "plugins": ["expo-router"]
+  }
+}
